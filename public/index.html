@@ -3,29 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Festival das Seleções 2026</title>
+  <title>Expo Copa do Mundo 2026</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: 'Poppins', sans-serif;
-      color: #ffffff;
+      color: #fff;
       min-height: 100vh;
       background:
-        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.8)),
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.82)),
         url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1800&q=80') center/cover fixed;
     }
 
@@ -33,24 +26,14 @@
       position: sticky;
       top: 0;
       z-index: 1000;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
       padding: 20px 8%;
-      background: rgba(0, 0, 0, 0.35);
+      background: rgba(0,0,0,0.35);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
     }
 
-    .logo {
-      font-size: 1.6rem;
-      font-weight: 800;
-      letter-spacing: 0.5px;
-    }
-
-    .logo span {
-      color: #ffd54a;
-    }
+    .logo { font-size: 1.6rem; font-weight: 800; }
+    .logo span { color: #ffd54a; }
 
     .hero {
       max-width: 1200px;
@@ -69,8 +52,8 @@
       font-size: 0.9rem;
       font-weight: 600;
       color: #ffd54a;
-      border: 1px solid rgba(255, 213, 74, 0.35);
-      background: rgba(255, 213, 74, 0.12);
+      border: 1px solid rgba(255,213,74,0.35);
+      background: rgba(255,213,74,0.12);
       margin-bottom: 20px;
     }
 
@@ -90,7 +73,7 @@
     .subtitle {
       font-size: 1.1rem;
       line-height: 1.9;
-      color: rgba(255, 255, 255, 0.88);
+      color: rgba(255,255,255,0.88);
       margin-bottom: 32px;
       max-width: 650px;
     }
@@ -109,12 +92,10 @@
       border-radius: 14px;
       font-weight: 700;
       transition: 0.3s ease;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
     }
 
-    .btn:hover {
-      transform: translateY(-3px) scale(1.02);
-    }
+    .btn:hover { transform: translateY(-3px) scale(1.02); }
 
     .btn-primary {
       background: linear-gradient(90deg, #ffd54a, #ff9f1c);
@@ -122,8 +103,8 @@
     }
 
     .btn-secondary {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
       color: #fff;
     }
 
@@ -134,8 +115,8 @@
     }
 
     .stat {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.08);
       backdrop-filter: blur(8px);
       padding: 22px;
       border-radius: 20px;
@@ -149,22 +130,17 @@
     }
 
     .card {
-      background: rgba(255, 255, 255, 0.10);
+      background: rgba(255,255,255,0.10);
       backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255,255,255,0.12);
       border-radius: 28px;
       padding: 36px;
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
     }
 
-    .card h2 {
-      font-size: 1.8rem;
-      margin-bottom: 28px;
-    }
+    .card h2 { font-size: 1.8rem; margin-bottom: 28px; }
 
-    .info-item {
-      margin-bottom: 22px;
-    }
+    .info-item { margin-bottom: 22px; }
 
     .info-item span {
       display: block;
@@ -176,57 +152,42 @@
       margin-bottom: 4px;
     }
 
-    .info-item strong {
-      font-size: 1.05rem;
-      font-weight: 600;
-    }
+    .info-item strong { font-size: 1.05rem; font-weight: 600; }
 
     .footer {
       text-align: center;
       padding: 35px 20px;
-      color: rgba(255, 255, 255, 0.7);
+      color: rgba(255,255,255,0.7);
       font-size: 0.95rem;
     }
 
     @media (max-width: 900px) {
-      .hero {
-        grid-template-columns: 1fr;
-        padding-top: 50px;
-      }
-
-      .stats {
-        grid-template-columns: 1fr;
-      }
-
-      .navbar {
-        padding: 18px 6%;
-      }
+      .hero { grid-template-columns: 1fr; padding-top: 50px; }
+      .stats { grid-template-columns: 1fr; }
+      .navbar { padding: 18px 6%; }
     }
   </style>
 </head>
 <body>
   <header class="navbar">
-    <div class="logo">Festival <span>das Seleções</span></div>
+    <div class="logo">Expo <span>Copa do Mundo 2026</span></div>
   </header>
 
   <main class="hero">
     <section>
-      <div class="badge">⚽ Evento Oficial • Copa do Mundo 2026</div>
+      <div class="badge">🏆 Evento Temático • FIFA World Cup 2026</div>
 
       <h1>
-        O maior encontro de
-        <span class="highlight">futebol e tecnologia</span>
+        Viva a emoção da
+        <span class="highlight">Copa do Mundo 2026</span>
       </h1>
 
       <p class="subtitle">
-        Um evento imperdível para os apaixonados por futebol.
-        Conheça as seleções mais vitoriosas da história das Copas do Mundo,
-        explore estatísticas exclusivas e acesse o sistema de cadastro
-        desenvolvido em Flask.
+        A Copa do Mundo de 2026 será realizada em três países: Canadá, Estados Unidos e México.
+        O torneio contará pela primeira vez com 48 seleções e será a maior edição da história.
       </p>
 
       <div class="actions">
-        <!-- Substitua pelo link real do seu site Flask -->
         <a
           href="https://SEU-SITE-FLASK.vercel.app"
           target="_blank"
@@ -236,60 +197,58 @@
         </a>
 
         <a href="#detalhes" class="btn btn-secondary">
-          Ver Detalhes do Evento
+          Ver Informações Oficiais
         </a>
       </div>
 
       <div class="stats">
         <div class="stat">
-          <h3>10</h3>
-          <p>Seleções em destaque</p>
+          <h3>48</h3>
+          <p>Seleções participantes</p>
         </div>
-
         <div class="stat">
-          <h3>32</h3>
-          <p>Países participantes</p>
+          <h3>3</h3>
+          <p>Países-sede</p>
         </div>
-
         <div class="stat">
-          <h3>100%</h3>
-          <p>Entrada gratuita</p>
+          <h3>104</h3>
+          <p>Partidas no torneio</p>
         </div>
       </div>
     </section>
 
     <aside class="card" id="detalhes">
-      <h2>📅 Informações do Evento</h2>
+      <h2>📅 Informações da Copa 2026</h2>
 
       <div class="info-item">
-        <span>Data</span>
-        <strong>15 de Julho de 2026</strong>
+        <span>Período</span>
+        <strong>11 de junho a 19 de julho de 2026</strong>
       </div>
 
       <div class="info-item">
-        <span>Horário</span>
-        <strong>14h às 22h</strong>
+        <span>Países-Sede</span>
+        <strong>Canadá, Estados Unidos e México</strong>
       </div>
 
       <div class="info-item">
-        <span>Local</span>
-        <strong>Centro de Convenções de São Paulo</strong>
+        <span>Formato</span>
+        <strong>48 seleções divididas em 12 grupos</strong>
       </div>
 
       <div class="info-item">
-        <span>Entrada</span>
-        <strong>Gratuita mediante inscrição</strong>
+        <span>Organização</span>
+        <strong>FIFA</strong>
       </div>
 
       <div class="info-item">
-        <span>Atrações</span>
-        <strong>Palestras, painéis interativos e ranking histórico</strong>
+        <span>Destaque</span>
+        <strong>Primeira Copa do Mundo com 48 equipes</strong>
       </div>
     </aside>
   </main>
 
   <footer class="footer">
-    © 2026 Festival das Seleções • Desenvolvido em Node.js e publicado na Vercel.
+    © 2026 Expo Copa do Mundo • Desenvolvido em Node.js e publicado na Vercel.
   </footer>
 </body>
 </html>
