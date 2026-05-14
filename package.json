@@ -1,0 +1,12 @@
+{
+    "name": "evento-paas",
+    "version": "1.0.0",
+    "description": "Site profissional de divulgação do Festival das Seleções 2026",
+    "main": "server.js",
+    "scripts": {
+      "start": "node server.js"
+    },
+    "dependencies": {
+      "express": "^4.19.2"
+    }
+  }
